@@ -4,15 +4,15 @@ The GIFs below show our project's end-to-end tests. The tests in this Wiki speci
 
 ### PAPILIO-19: Login 
 
-Linked to [AT]
+Linked to [AT-19](https://github.com/Chrysalis-Papilio/Soen-490-Papilio/issues/15)
 
 ### PAPILIO-20: Register an account
 
-Linked to [AT]
+Linked to [AT-20](https://github.com/Chrysalis-Papilio/Soen-490-Papilio/issues/16)
 
 ### PAPILIO-17: Customize profile
 
-Linked to [AT]
+Linked to [AT-17](https://github.com/Chrysalis-Papilio/Soen-490-Papilio/issues/17)
 
 ## PAPILIO-5: Create activities
 
