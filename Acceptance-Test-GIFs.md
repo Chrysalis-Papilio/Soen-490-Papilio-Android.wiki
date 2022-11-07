@@ -4,7 +4,7 @@ The GIFs below show our project's end-to-end tests. The tests in this Wiki speci
 
 Linked to [AT]
 
-## PAPILIO-44: Create employee account(s)
+## PAPILIO-44: Create an employee account
 
 Linked to [AT]
 
