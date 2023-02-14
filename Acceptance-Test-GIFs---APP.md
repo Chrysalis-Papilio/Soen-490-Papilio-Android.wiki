@@ -6,6 +6,8 @@ The GIFs below show our project's end-to-end tests. The tests in this Wiki speci
 
 Linked to [AT-19](https://github.com/Chrysalis-Papilio/Soen-490-Papilio/issues/15)
 
+
+
 ### PAPILIO-20: Register an account
 
 Linked to [AT-20](https://github.com/Chrysalis-Papilio/Soen-490-Papilio/issues/16)
@@ -19,6 +21,8 @@ Linked to [AT-17](https://github.com/Chrysalis-Papilio/Soen-490-Papilio/issues/1
 ### PAPILIO-23: Create an activity
 
 Linked to [AT]
+
+![create_activity](https://user-images.githubusercontent.com/9057422/218622323-4840bd89-e15c-430e-86de-08da0ba735a0.gif)
 
 ### PAPILIO-24: See suggestions
 
