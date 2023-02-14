@@ -24,11 +24,13 @@ Linked to [AT]
 
 Linked to [AT]
 
-### PAPILIO-25: Keep track of current and previous activites
+### PAPILIO-25: Keep track of current and previous activities
 
 Linked to [AT]
 
 ### PAPILIO-26: Manage self-created activity
 
 Linked to [AT]
+
+## PAPILIO-17: Customize Account
 
