@@ -12,12 +12,15 @@ Linked to [AT-19](https://github.com/Chrysalis-Papilio/Soen-490-Papilio/issues/1
 
 - Login with Name, Email and Password:
 
-
+![login_normal](https://user-images.githubusercontent.com/9057422/218624878-44ba3ad1-188f-4c8d-b4cf-ef53031b09c6.gif)
 
 
 ### PAPILIO-20: Register an account
 
 Linked to [AT-20](https://github.com/Chrysalis-Papilio/Soen-490-Papilio/issues/16)
+
+![signup_normal](https://user-images.githubusercontent.com/9057422/218624953-5fc9e0de-6f29-40a1-a3f4-3c827b81f4ea.gif)
+
 
 ### PAPILIO-17: Customize profile
 
@@ -30,16 +33,4 @@ Linked to [AT-17](https://github.com/Chrysalis-Papilio/Soen-490-Papilio/issues/1
 Linked to [AT]
 
 ![create_activity](https://user-images.githubusercontent.com/9057422/218622323-4840bd89-e15c-430e-86de-08da0ba735a0.gif)
-
-### PAPILIO-24: See suggestions
-
-Linked to [AT]
-
-### PAPILIO-25: Keep track of current and previous activities
-
-Linked to [AT]
-
-### PAPILIO-26: Manage self-created activity
-
-Linked to [AT]
 
