@@ -6,6 +6,12 @@ The GIFs below show our project's end-to-end tests. The tests in this Wiki speci
 
 Linked to [AT-19](https://github.com/Chrysalis-Papilio/Soen-490-Papilio/issues/15)
 
+- Login with Google:
+![login_google](https://user-images.githubusercontent.com/9057422/218622883-85890f67-fba4-4288-9fbc-2b5bca67dad9.gif)
+
+- Login with Name, Email and Password:
+
+
 
 
 ### PAPILIO-20: Register an account
