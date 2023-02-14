@@ -32,5 +32,3 @@ Linked to [AT]
 
 Linked to [AT]
 
-## PAPILIO-17: Customize Account
-
